@@ -30,4 +30,8 @@ The native window, local library scanner, player, history, and schedule are adap
 
 The public build contains no bundled films, copyrighted catalog dumps, remote catalog or streaming providers, parent relay, TinyBell integration, personal hostnames, credentials, or deployment data. It scans only folders the user selects and sends no media or activity to a service. The daily minute cap defaults to off; this is a local library app, not a device-wide parental-control system. The Swift build and all eight schedule cases passed. Playback in the native WebKit window has not been tested.
 
-The app uses Apple’s AppKit, Foundation, WebKit and AVFoundation frameworks. The demo clip was rendered from the B4 example, and the screenshots show simulated library data. No separate source license has been assigned.
+The app uses Apple’s AppKit, Foundation, WebKit and AVFoundation frameworks. The demo clip was rendered from the B4 example, and the screenshots show simulated library data.
+
+## Authorship and rights
+
+Original project code by [Edwin Novak](https://github.com/edwin0912-00). Publication grants no additional license to reuse, modify or redistribute this work. Existing licenses, contributor rights and third-party notices remain in effect.
