@@ -1,0 +1,112 @@
+{
+  "rules": {
+    "weekday": {
+      "limit": 45,
+      "sleep": "21:00",
+      "wake": "07:00"
+    },
+    "weekend": {
+      "limit": 90,
+      "sleep": "22:00",
+      "wake": "08:00"
+    }
+  },
+  "cases": [
+    {
+      "name": "Tue 16:30 open",
+      "year": 2026,
+      "month": 12,
+      "day": 15,
+      "hour": 16,
+      "minute": 30,
+      "used": 20,
+      "locked": "",
+      "kind": "weekday",
+      "warn": ""
+    },
+    {
+      "name": "Tue 17:10 limit warning",
+      "year": 2026,
+      "month": 12,
+      "day": 15,
+      "hour": 17,
+      "minute": 10,
+      "used": 42,
+      "locked": "",
+      "kind": "weekday",
+      "warn": "Ще 3 хв на сьогодні"
+    },
+    {
+      "name": "Tue 17:15 daily limit",
+      "year": 2026,
+      "month": 12,
+      "day": 15,
+      "hour": 17,
+      "minute": 15,
+      "used": 45,
+      "locked": "limit",
+      "kind": "weekday",
+      "warn": ""
+    },
+    {
+      "name": "Tue 20:52 bedtime warning",
+      "year": 2026,
+      "month": 12,
+      "day": 15,
+      "hour": 20,
+      "minute": 52,
+      "used": 15,
+      "locked": "",
+      "kind": "weekday",
+      "warn": "Скоро час спати: о 21:00"
+    },
+    {
+      "name": "Tue 21:05 bedtime lock",
+      "year": 2026,
+      "month": 12,
+      "day": 15,
+      "hour": 21,
+      "minute": 5,
+      "used": 15,
+      "locked": "sleep",
+      "kind": "weekday",
+      "warn": ""
+    },
+    {
+      "name": "Fri 21:15 weekend rollover",
+      "year": 2026,
+      "month": 12,
+      "day": 18,
+      "hour": 21,
+      "minute": 15,
+      "used": 30,
+      "locked": "",
+      "kind": "weekday",
+      "warn": ""
+    },
+    {
+      "name": "Sat 07:30 morning lock",
+      "year": 2026,
+      "month": 12,
+      "day": 19,
+      "hour": 7,
+      "minute": 30,
+      "used": 0,
+      "locked": "sleep",
+      "kind": "weekend",
+      "warn": ""
+    },
+    {
+      "name": "Sat 10:00 open",
+      "year": 2026,
+      "month": 12,
+      "day": 19,
+      "hour": 10,
+      "minute": 0,
+      "used": 30,
+      "locked": "",
+      "kind": "weekend",
+      "warn": ""
+    }
+  ]
+}
