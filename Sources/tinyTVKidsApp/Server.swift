@@ -5,7 +5,7 @@ import TinyTVKidsCore
 
 final class PhoneServer {
     private var listener: NWListener?
-    private let q = DispatchQueue(label: "tinydolbo.http")
+    private let q = DispatchQueue(label: "tinytvkids.http")
 
     /// Tries the ports 8991...8999 and, for each, three ways of listening on loopback only (the Network framework of macOS 13 refused
     /// one of them with "address in use" on a Mac where nothing held the port; each way is tried until one reports ready).

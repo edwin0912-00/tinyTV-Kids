@@ -58,7 +58,7 @@ public final class Schedule: @unchecked Sendable {
         return weekday == 1 || weekday == 7
     }
     private static func hhmm(_ value: Int) -> String { String(format: "%02d:%02d", (value / 60) % 24, value % 60) }
-    private static func duration(_ value: Int) -> String { value >= 60 ? "\(value / 60) hr \(value % 60 > 0 ? "\(value % 60) min" : "")" : "\(value) min" }
+    private static func duration(_ value: Int) -> String { value >= 60 ? "\(value / 60) год\(value % 60 > 0 ? " \(value % 60) хв" : "")" : "\(value) хв" }
 
     public static func state(rules: [String: Any], at now: Date, used: Double) -> [String: Any] {
         let calendar = Calendar.current

@@ -3,7 +3,7 @@ import WebKit
 import TinyTVKidsCore
 
 @main
-struct TinyDolboMain {
+struct TinyTVKidsMain {
     @MainActor static func main() {
         let app = NSApplication.shared
         let delegate = KidsApp()
@@ -35,7 +35,7 @@ final class KidsApp: NSObject, NSApplicationDelegate, WKNavigationDelegate, WKUI
         w.minSize = NSSize(width: 640, height: 420)
         w.backgroundColor = NSColor(calibratedRed: 0.055, green: 0.059, blue: 0.075, alpha: 1)
         let config = WKWebViewConfiguration()
-        config.userContentController.add(self, name: "dolbo")
+        config.userContentController.add(self, name: "tinyTVKids")
         config.mediaTypesRequiringUserActionForPlayback = []
         config.allowsAirPlayForMediaPlayback = false
         config.preferences.javaScriptCanOpenWindowsAutomatically = false

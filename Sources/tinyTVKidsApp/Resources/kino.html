@@ -97,7 +97,7 @@ h2{font-size:1.55rem;margin:0;letter-spacing:-.01em}
 .sbox input:focus{border-color:var(--acc)}
 .sbox button{padding:0 2rem;border-radius:999px;background:var(--acc);color:#1a1200;font-weight:800;font-size:1.2rem}
 
-/* «Попросити в батьків» (owner 2026-10-31): a hit that the 18+ gate hides is a grey card with no poster - title and year only - and a button for the parents. */
+/* A title hidden by the age gate is shown as a card without its poster. */
 .askt{display:block;min-width:0}
 .askt .cover{display:grid;place-items:center;background:#212637;border:.12rem dashed #3b4261;box-shadow:none}
 .askt .askin{padding:1rem;text-align:center;color:var(--mute)}
@@ -146,7 +146,7 @@ h2{font-size:1.55rem;margin:0;letter-spacing:-.01em}
 #pTitle small{display:block;font-size:1rem;font-weight:600;color:#cdd3e6}
 #pClose{width:3.4rem;height:3.4rem;border-radius:50%;background:#ffffff26;display:grid;place-items:center;font-size:1.5rem}
 #pClose:hover{background:#ffffff40}
-#pScary{margin-left:auto;padding:0 1.7rem;background:#ff6b6b;color:#2a0505;font-weight:800}   /* «Страшно!» (owner 2026-10-31) */
+#pScary{margin-left:auto;padding:0 1.7rem;background:#ff6b6b;color:#2a0505;font-weight:800}
 #pScary:hover{background:#ff8585}
 #pBar{bottom:0;padding:3.5rem 1.8rem 1.6rem;background:linear-gradient(transparent,#000000d9)}
 .prow{display:flex;align-items:center;gap:1rem}
@@ -175,8 +175,8 @@ h2{font-size:1.55rem;margin:0;letter-spacing:-.01em}
   font-weight:650;font-size:1.05rem;transition:transform .25s;max-width:80vw;text-align:center}
 #toast.show{transform:translateX(-50%) translateY(0);visibility:visible}
 
-/* the day's limit and sleep hours (owner 2026-10-31; Schedule.swift): a chip with the minutes left, and a lock screen over everything */
-/* choosing (sub-project 3, owner 2026-10-31): «Сюрприз», the learn chip, subtitles, a big focus ring for the arrow keys and a remote */
+/* The day's limit and sleep hours use Schedule.swift. */
+/* Additional controls include surprise selection, subtitles and keyboard focus. */
 #bSurprise{min-width:0;margin-left:1rem;background:#ffb02026;color:var(--acc);font-weight:750;white-space:nowrap}
 #bSurprise:hover{background:#ffb02040}
 .chip.learn{background:#37d6c41f;color:var(--acc2)}.chip.learn.on{background:var(--acc2);color:#04201d}
@@ -211,7 +211,7 @@ h2{font-size:1.55rem;margin:0;letter-spacing:-.01em}
     <button class="pbtn big" id="pPlay" aria-label="Пауза">Ⅱ</button>
     <button class="pbtn" id="pFwd" aria-label="Вперед на 10 секунд">10 ⟳</button>
     <span class="ptime" id="pCur">0:00</span><input type="range" id="pSeek" min="0" max="1000" value="0" aria-label="Перемотка"><span class="ptime" id="pDur">0:00</span>
-    <button class="pbtn" id="pFs" aria-label="На весь экран">⛶</button>
+    <button class="pbtn" id="pFs" aria-label="На весь екран">⛶</button>
   </div></div>
 </div>
 <div id="toast" role="status" aria-live="polite"></div>
@@ -233,8 +233,8 @@ function card(item) {
 function imgFail(img) { const cover = img.parentNode; img.remove(); cover.insertAdjacentHTML('afterbegin', `<span class="ini">${esc(cover.dataset.i)}</span>`); }
 function folderButtons() { return `<div class="chips"><button class="chip" id="addFolder">Додати папку…</button><button class="chip" id="openFolder">Відкрити основну папку</button></div>`; }
 function bindFolders() {
-  $('addFolder')?.addEventListener('click', () => window.webkit?.messageHandlers?.dolbo?.postMessage({cmd:'chooseFolder'}));
-  $('openFolder')?.addEventListener('click', () => window.webkit?.messageHandlers?.dolbo?.postMessage({cmd:'openFolder'}));
+  $('addFolder')?.addEventListener('click', () => window.webkit?.messageHandlers?.tinyTVKids?.postMessage({cmd:'chooseFolder'}));
+  $('openFolder')?.addEventListener('click', () => window.webkit?.messageHandlers?.tinyTVKids?.postMessage({cmd:'openFolder'}));
 }
 async function library() {
   const data = await api('kino/library');
