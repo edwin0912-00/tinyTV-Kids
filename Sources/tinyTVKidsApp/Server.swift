@@ -123,7 +123,7 @@ final class PhoneServer {
             }
             return
         }
-        // The only other command: a cheap "is the core up" answer. Everything else is gone with the TV.
+        // The only other command: a cheap "is the core up" answer.
         if r.method == "GET", cmd == "state" { return reply(c, 200, "application/json", Data("{\"app\":\"tinyTV Kids\",\"offline\":true}".utf8)) }
         reply(c, 404, "text/plain", Data("unknown command".utf8))
     }

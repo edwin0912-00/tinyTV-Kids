@@ -1,5 +1,5 @@
-// tinyTV Kids local media library. Videos in ~/Movies/tinyTV-Kids and in any folder the user selected are listed in «Моя бібліотека» and play in the same
-// full-window player as the films. Files are served to the window by the core with Range support (seeking works), covers are
+// tinyTV Kids local media library. Videos in ~/Movies/tinyTV-Kids and in any folder the user selected are listed in «Моя бібліотека» and play in the
+// full-window player. Files are served to the window by the core with Range support (seeking works), covers are
 // frames taken from the video itself. WebKit plays mp4 / m4v / mov (H.264, HEVC) and, on macOS 13.3+, webm; mkv, avi and
 // the like need a converter this app does not carry, so they are counted but not listed.
 // Files stay in their selected folders; the app makes no copies and sends nothing away.
